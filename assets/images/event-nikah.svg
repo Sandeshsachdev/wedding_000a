@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#03050c" />
+      <stop offset="52%" stop-color="#0a1c47" />
+      <stop offset="100%" stop-color="#040710" />
+    </linearGradient>
+    <radialGradient id="sanctumGlow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#f7dc88" stop-opacity="0.42" />
+      <stop offset="45%" stop-color="#1e429f" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#040710" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1bd" />
+      <stop offset="45%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#876114" />
+    </linearGradient>
+    <linearGradient id="sapphireSilk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173a8a" />
+      <stop offset="55%" stop-color="#0b1d4c" />
+      <stop offset="100%" stop-color="#050b1d" />
+    </linearGradient>
+    <linearGradient id="marbleFloor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#09132e" />
+      <stop offset="100%" stop-color="#020308" />
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4c8" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#f5c95d" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#f5c95d" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Night Sky Backdrop -->
+  <rect width="800" height="450" fill="url(#skyGrad)" />
+  <rect width="800" height="450" fill="url(#sanctumGlow)" />
+
+  <!-- Subtle Starlight Field -->
+  <g fill="#fde68a" opacity="0.65">
+    <circle cx="95" cy="48" r="1.1" />
+    <circle cx="172" cy="74" r="1.4" />
+    <circle cx="255" cy="36" r="0.9" />
+    <circle cx="340" cy="62" r="1.2" />
+    <circle cx="465" cy="40" r="1.3" />
+    <circle cx="548" cy="70" r="1.0" />
+    <circle cx="642" cy="45" r="1.5" />
+    <circle cx="718" cy="82" r="1.1" />
+    <circle cx="130" cy="118" r="0.9" />
+    <circle cx="670" cy="126" r="1.0" />
+  </g>
+
+  <!-- Polished Black Marble Floor & Reflections -->
+  <polygon points="0,335 800,335 800,450 0,450" fill="url(#marbleFloor)" />
+  <ellipse cx="400" cy="378" rx="220" ry="34" fill="#d4af37" opacity="0.1" />
+  <ellipse cx="400" cy="375" rx="125" ry="20" fill="#fff0b8" opacity="0.14" />
+
+  <!-- Outer Palace Mughal Arch Frame -->
+  <path d="M90,340 L90,145 Q90,72 210,55 Q335,40 400,18 Q465,40 590,55 Q710,72 710,145 L710,340 Z"
+        fill="none" stroke="url(#goldLeaf)" stroke-width="2.2" opacity="0.72" />
+  <path d="M110,340 L110,152 Q110,88 220,72 Q338,56 400,36 Q462,56 580,72 Q690,88 690,152 L690,340 Z"
+        fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.4" />
+
+  <!-- Left & Right Royal Sapphire Silk Drapes -->
+  <path d="M0,0 L215,0 C190,110 155,215 110,345 L0,345 Z" fill="url(#sapphireSilk)" opacity="0.92" />
+  <path d="M215,0 C186,112 152,218 110,345" fill="none" stroke="url(#goldLeaf)" stroke-width="2" opacity="0.75" />
+  <path d="M800,0 L585,0 C610,110 645,215 690,345 L800,345 Z" fill="url(#sapphireSilk)" opacity="0.92" />
+  <path d="M585,0 C614,112 648,218 690,345" fill="none" stroke="url(#goldLeaf)" stroke-width="2" opacity="0.75" />
+
+  <!-- Inner Sacred Nikah Archway -->
+  <path d="M250,342 L250,185 C250,130 330,105 400,78 C470,105 550,130 550,185 L550,342"
+        fill="#060f28" fill-opacity="0.78" stroke="url(#goldLeaf)" stroke-width="3" />
+  <path d="M266,342 L266,190 C266,144 338,120 400,96 C462,120 534,144 534,190 L534,342"
+        fill="none" stroke="url(#goldLeaf)" stroke-width="1" stroke-dasharray="4 4" opacity="0.75" />
+
+  <!-- Golden Crescent Finial Inside Arch -->
+  <g transform="translate(400, 128)">
+    <circle cx="0" cy="0" r="16" fill="none" stroke="url(#goldLeaf)" stroke-width="1.2" opacity="0.65" />
+    <path d="M-4,-8 A9,9 0 1,0 7,5 A7,7 0 1,1 -4,-8 Z" fill="url(#goldLeaf)" />
+    <polygon points="4,-4 5.5,-1 8.5,-1 6,1 7,4 4,2 1,4 2,1 -0.5,-1 2.5,-1" fill="#fff0b8" />
+  </g>
+
+  <!-- Hanging Brass & Crystal Lanterns -->
+  <!-- Center Chandelier Lantern -->
+  <line x1="400" y1="36" x2="400" y2="162" stroke="#d4af37" stroke-width="1.2" />
+  <circle cx="400" cy="186" r="46" fill="url(#lanternGlow)" />
+  <path d="M388,166 L412,166 L416,184 L400,204 L384,184 Z" fill="#fff0b8" stroke="#d4af37" stroke-width="1.5" />
+
+  <!-- Left Lanterns -->
+  <line x1="215" y1="56" x2="215" y2="148" stroke="#d4af37" stroke-width="1" opacity="0.85" />
+  <circle cx="215" cy="166" r="36" fill="url(#lanternGlow)" />
+  <path d="M206,150 L224,150 L227,165 L215,180 L203,165 Z" fill="#ffe999" stroke="#d4af37" stroke-width="1.3" />
+
+  <line x1="305" y1="88" x2="305" y2="188" stroke="#d4af37" stroke-width="1" opacity="0.8" />
+  <circle cx="305" cy="204" r="30" fill="url(#lanternGlow)" />
+  <path d="M298,191 L312,191 L315,204 L305,216 L295,204 Z" fill="#ffe999" stroke="#d4af37" stroke-width="1.2" />
+
+  <!-- Right Lanterns -->
+  <line x1="585" y1="56" x2="585" y2="148" stroke="#d4af37" stroke-width="1" opacity="0.85" />
+  <circle cx="585" cy="166" r="36" fill="url(#lanternGlow)" />
+  <path d="M576,150 L594,150 L597,165 L585,180 L573,165 Z" fill="#ffe999" stroke="#d4af37" stroke-width="1.3" />
+
+  <line x1="495" y1="88" x2="495" y2="188" stroke="#d4af37" stroke-width="1" opacity="0.8" />
+  <circle cx="495" cy="204" r="30" fill="url(#lanternGlow)" />
+  <path d="M488,191 L502,191 L505,204 L495,216 L485,204 Z" fill="#ffe999" stroke="#d4af37" stroke-width="1.2" />
+
+  <!-- White Jasmine & Ivory Rose Floral Garlands on Arch -->
+  <g fill="#f8fafc" opacity="0.92">
+    <circle cx="252" cy="212" r="7" />
+    <circle cx="262" cy="186" r="6" />
+    <circle cx="280" cy="158" r="8" />
+    <circle cx="308" cy="134" r="7" />
+    <circle cx="342" cy="112" r="6" />
+    <circle cx="458" cy="112" r="6" />
+    <circle cx="492" cy="134" r="7" />
+    <circle cx="520" cy="158" r="8" />
+    <circle cx="538" cy="186" r="6" />
+    <circle cx="548" cy="212" r="7" />
+  </g>
+  <g fill="#3b82f6" opacity="0.82">
+    <circle cx="272" cy="172" r="4.5" />
+    <circle cx="326" cy="124" r="4.5" />
+    <circle cx="474" cy="124" r="4.5" />
+    <circle cx="528" cy="172" r="4.5" />
+  </g>
+
+  <!-- Royal Nikah Dais & Twin Velvet Cushion Seats -->
+  <rect x="295" y="324" width="210" height="18" rx="4" fill="#0d2259" stroke="url(#goldLeaf)" stroke-width="1.5" />
+  <rect x="330" y="295" width="58" height="29" rx="6" fill="#13317a" stroke="url(#goldLeaf)" stroke-width="1.4" />
+  <rect x="412" y="295" width="58" height="29" rx="6" fill="#13317a" stroke="url(#goldLeaf)" stroke-width="1.4" />
+
+  <!-- Glowing Floor Candle Pillars -->
+  <g>
+    <rect x="208" y="318" width="12" height="24" rx="2" fill="#f8fafc" opacity="0.88" />
+    <circle cx="214" cy="313" r="8" fill="url(#lanternGlow)" />
+    <rect x="232" y="325" width="10" height="17" rx="2" fill="#f8fafc" opacity="0.85" />
+    <circle cx="237" cy="321" r="7" fill="url(#lanternGlow)" />
+    <rect x="558" y="325" width="10" height="17" rx="2" fill="#f8fafc" opacity="0.85" />
+    <circle cx="563" cy="321" r="7" fill="url(#lanternGlow)" />
+    <rect x="580" y="318" width="12" height="24" rx="2" fill="#f8fafc" opacity="0.88" />
+    <circle cx="586" cy="313" r="8" fill="url(#lanternGlow)" />
+  </g>
+</svg>
