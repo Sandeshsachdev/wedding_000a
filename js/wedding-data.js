@@ -50,8 +50,8 @@ export const WEDDING_CONFIG = {
     ],
   },
   audio: {
-    trackTitle: "Kudmayi · Wedding Song",
-    src: "./assets/audio/kudmayi-wedding.mp3",
+    trackTitle: "Saiyaan Dil Mein Aana · Royal Mix",
+    src: "./assets/audio/saiyaan-dil-mein-aana.mp3",
     defaultVolume: 0.85,
   },
   events: [
