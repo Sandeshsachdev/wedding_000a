@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#04060d" />
+  <title>Alizeh Weds Shehryar — Shahi Bangla Royal Wedding Invitation</title>
+  <meta
+    name="description"
+    content="Walk up to the Shahi Bangla royal door and celebrate the wedding of Alizeh Mansoor &amp; Shehryar Qureshi."
+  />
+
+  <meta property="og:title" content="Alizeh Weds Shehryar — Shahi Bangla Royal Invitation" />
+  <meta
+    property="og:description"
+    content="Open the royal Shahi Bangla doors to unveil Mehndi, Nikah, Baraat &amp; Walima celebrations."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Lightweight Ambient Royal Backdrop (Zero Blur Cost) -->
+  <div class="ambient-studio-bg" aria-hidden="true">
+    <div class="studio-monogram-watermark">A &amp; S</div>
+  </div>
+
+  <!-- Desktop Showcase Side Info -->
+  <aside class="desktop-showcase-meta" aria-label="Invitation navigation">
+    <div class="brand-badge">
+      <span class="badge-dot"></span>
+      <span id="studio-brand-name">Zari &amp; Sapphire Atelier</span>
+    </div>
+    <h1 class="showcase-title">Alizeh <em>&amp;</em> Shehryar</h1>
+    <p class="showcase-subtitle" id="studio-edition-label">Royal Blue · Obsidian · Burnished Gold</p>
+    <div class="desktop-quick-links" id="desktop-quick-links"></div>
+    <p class="desktop-hint">Scroll, swipe, or click any section after opening the royal door</p>
+  </aside>
+
+  <!-- Main Portrait Palace Stage -->
+  <main id="palace-stage" class="palace-stage">
+    <canvas id="stardust-canvas" class="stardust-canvas" aria-hidden="true"></canvas>
+    <canvas id="fireworks-canvas" class="fireworks-canvas" aria-hidden="true"></canvas>
+
+    <!-- ================================================================
+         ONE-TIME ENTRANCE: ROAD POV -> WALK TO SHAHI BANGLA -> OPEN DOOR
+         ================================================================ -->
+    <section id="gate-overlay" class="gate-overlay" aria-label="Approach the Shahi Bangla">
+      <!-- 0A: Midnight Royal Boulevard POV -->
+      <div id="road-pov-scene" class="road-pov-scene is-active">
+        <div class="road-camera-rig" id="road-camera-rig">
+          <img
+            src="./assets/images/road-shahi-bangla.jpg"
+            alt="First-person view looking down a lantern-lit royal boulevard toward the Shahi Bangla"
+            class="road-pov-img"
+            decoding="async"
+          />
+          <div class="road-sapphire-atmosphere" aria-hidden="true"></div>
+          <div class="road-walk-streaks" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="road-ui-veil">
+          <div class="road-top-crest">
+            <span class="crest-pill" id="road-eyebrow">A Royal Journey Begins</span>
+            <p class="road-couple-tag">Alizeh <em>&amp;</em> Shehryar</p>
+          </div>
+
+          <div class="road-bottom-panel">
+            <h2 class="road-title" id="road-title">The Shahi Bangla Awaits</h2>
+            <p class="road-subtitle" id="road-subtitle"></p>
+            <button id="walk-road-btn" class="btn-royal-gold pulse-cta" type="button">
+              <span id="walk-road-label">Walk to the Royal Door</span>
+              <span class="btn-arrow" aria-hidden="true">⟶</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 0B: Arrived Close at the Main Shahi Bangla Double Doors -->
+      <div id="main-door-scene" class="main-door-scene" aria-hidden="true">
+        <div class="doors-3d-frame">
+          <div class="shahi-leaf shahi-leaf-left">
+            <div class="shahi-leaf-art"></div>
+            <div class="shahi-leaf-gold-seam"></div>
+          </div>
+          <div class="shahi-leaf shahi-leaf-right">
+            <div class="shahi-leaf-art"></div>
+            <div class="shahi-leaf-gold-seam"></div>
+          </div>
+          <div class="door-interior-bloom" aria-hidden="true"></div>
+        </div>
+
+        <div class="main-door-ui">
+          <header class="main-door-header">
+            <span class="crest-pill" id="main-door-eyebrow">Shahi Darwaza · Main Entrance</span>
+            <h2 class="main-door-title" id="main-door-title">Alizeh &amp; Shehryar</h2>
+            <p class="main-door-sub" id="main-door-subtitle"></p>
+          </header>
+
+          <button id="open-main-door-btn" class="door-open-action-wrap" type="button" aria-label="Open the royal Shahi Bangla doors">
+            <span class="royal-knocker-seal" aria-hidden="true">
+              <span class="knocker-ring"></span>
+              <span class="knocker-core">
+                <strong class="knocker-monogram">A&amp;S</strong>
+                <small>Shahi Darwaza</small>
+              </span>
+            </span>
+            <span class="btn-royal-gold door-cta-pill">
+              <span aria-hidden="true">✦</span>
+              <span id="open-main-door-label">Open the Royal Door</span>
+            </span>
+          </button>
+
+          <p class="door-tap-hint">Tap button or doors to enter amidst royal fireworks</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT-EDGE PROGRESS RAIL -->
+    <nav id="progress-rail" class="progress-rail is-hidden" aria-label="Invitation cards progress"></nav>
+
+    <!-- ================================================================
+         SMOOTH VERTICAL CARD DECK (NO EXTRA DOORS — DIRECT FLOW)
+         ================================================================ -->
+    <div id="card-deck" class="card-deck" tabindex="0">
+      <!-- CARD 0: ROMANTIC COUPLE LEFT + WEDDING ANNOUNCEMENT RIGHT -->
+      <section class="invite-card card-couple" id="card-0" data-card-index="0" data-label="The Couple">
+        <div class="couple-media-backdrop">
+          <img
+            src="./assets/images/couple-left-royal.jpg"
+            alt="Alizeh and Shehryar standing romantically on the left in royal sapphire and gold attire"
+            class="couple-portrait-img"
+            decoding="async"
+          />
+          <div class="couple-left-aura" aria-hidden="true"></div>
+          <div class="couple-zari-shimmer" aria-hidden="true"></div>
+          <span class="royal-spark spark-a" aria-hidden="true"></span>
+          <span class="royal-spark spark-b" aria-hidden="true"></span>
+          <span class="royal-spark spark-c" aria-hidden="true"></span>
+          <div class="couple-split-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="couple-split-layout">
+          <div class="couple-left-zone" aria-hidden="true">
+            <div class="couple-left-monogram-tag">A &amp; S</div>
+          </div>
+
+          <div class="couple-right-zone">
+            <div class="couple-right-panel">
+              <p class="bismillah-arabic" data-foil data-seq="1" id="hero-bismillah">
+                بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ
+              </p>
+              <p class="bismillah-trans" data-foil data-seq="2" id="hero-bismillah-tr"></p>
+
+              <div class="gold-hairline" aria-hidden="true"></div>
+
+              <p class="hero-eyebrow" data-foil data-seq="3" id="hero-eyebrow"></p>
+              <p class="hero-announce-prefix" data-foil data-seq="4" id="hero-announce-prefix"></p>
+
+              <div class="couple-names-vertical">
+                <h1 class="couple-script-name" data-foil data-seq="5" id="hero-bride-first">Alizeh</h1>
+                <span class="couple-full-sub" data-foil data-seq="5" id="hero-bride-full">Alizeh Mansoor</span>
+
+                <div class="weds-crest-badge" data-foil data-seq="6">
+                  <span></span>
+                  <em>Weds</em>
+                  <span></span>
+                </div>
+
+                <h1 class="couple-script-name" data-foil data-seq="7" id="hero-groom-first">Shehryar</h1>
+                <span class="couple-full-sub" data-foil data-seq="7" id="hero-groom-full">Shehryar Qureshi</span>
+              </div>
+
+              <p class="hero-tagline" data-foil data-seq="8" id="hero-tagline"></p>
+
+              <div class="hero-date-chip" data-foil data-seq="9" id="hero-date-city">
+                January 22 – 24, 2027 · Islamabad
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-bottom-cta">
+          <button type="button" class="btn-next-card" data-jump-card="1">
+            <span id="hero-next-prompt">Families &amp; Invitation</span>
+            <span aria-hidden="true">↓</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- CARD 1: SACRED INVITATION & FAMILIES' NAMES -->
+      <section class="invite-card card-families" id="card-1" data-card-index="1" data-label="Families">
+        <div class="royal-arch-card">
+          <div class="arch-filigree-border"></div>
+          <div class="card-scroll-inner">
+            <span class="royal-tag" data-foil data-seq="1">With Heartfelt Honor</span>
+            <h2 class="card-heading" data-foil data-seq="2" id="invite-heading">Sacred Union &amp; Families</h2>
+
+            <blockquote class="quran-verse" data-foil data-seq="3" id="invite-verse"></blockquote>
+            <p class="verse-ref" data-foil data-seq="4" id="invite-verse-ref"></p>
+
+            <div class="sapphire-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+
+            <div class="invite-prose" id="invite-prose"></div>
+
+            <div class="families-grid" id="families-grid"></div>
+
+            <p class="hospitality-note" data-foil data-seq="10" id="hospitality-note"></p>
+
+            <div class="theme-swatches" aria-label="Royal Wedding Color Theme">
+              <span class="swatch-pill"><i style="background:#102b6b"></i>Royal Sapphire</span>
+              <span class="swatch-pill"><i style="background:#05070e"></i>Obsidian</span>
+              <span class="swatch-pill"><i style="background:#d4af37"></i>Burnished Gold</span>
+            </div>
+
+            <div class="card-inline-next">
+              <button type="button" class="btn-next-card" data-jump-card="2">
+                <span>Next · Event 01: Mehndi</span>
+                <span aria-hidden="true">↓</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARDS 2-5: 4 EVENTS (Mehndi, Nikah, Baraat, Walima) -->
+      <div id="events-mount"></div>
+
+      <!-- CARD 6: GRAND FINALE — DUAS & SILENT ROYAL FIREWORKS -->
+      <section class="invite-card card-finale" id="card-6" data-card-index="6" data-label="Duas &amp; Finale">
+        <div class="royal-arch-card finale-arch">
+          <div class="arch-filigree-border"></div>
+
+          <div class="astrolabe-backdrop" aria-hidden="true">
+            <svg viewBox="0 0 320 320" class="astrolabe-outer">
+              <circle cx="160" cy="160" r="146" fill="none" stroke="rgba(212,175,55,0.22)" stroke-width="1" stroke-dasharray="6 5" />
+              <circle cx="160" cy="160" r="122" fill="none" stroke="rgba(59,130,246,0.34)" stroke-width="1.2" />
+              <polygon points="160,16 184,116 284,160 184,204 160,304 136,204 36,160 136,116" fill="none" stroke="rgba(212,175,55,0.2)" stroke-width="1" />
+            </svg>
+          </div>
+
+          <div class="card-scroll-inner finale-inner">
+            <div class="finale-crest-seal">
+              <svg viewBox="0 0 140 140" class="finale-seal-svg" aria-hidden="true">
+                <circle cx="70" cy="70" r="60" fill="rgba(9, 22, 58, 0.85)" stroke="url(#goldRingGrad)" stroke-width="2" />
+                <circle cx="70" cy="70" r="51" fill="none" stroke="rgba(247, 227, 156, 0.48)" stroke-width="1" stroke-dasharray="3 4" />
+                <defs>
+                  <linearGradient id="goldRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#fff1be" />
+                    <stop offset="50%" stop-color="#d4af37" />
+                    <stop offset="100%" stop-color="#8b6718" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="finale-monogram">
+                <span>A</span>
+                <small>&amp;</small>
+                <span>S</span>
+              </div>
+            </div>
+
+            <span class="royal-tag" data-foil data-seq="1" id="finale-eyebrow">Bound in Prayers &amp; Light</span>
+            <h2 class="finale-heading" data-foil data-seq="2" id="finale-heading">Duas for Forever</h2>
+
+            <p class="finale-arabic-dua" data-foil data-seq="3" id="finale-arabic-dua"></p>
+            <p class="finale-urdu-dua" data-foil data-seq="4" id="finale-urdu-dua"></p>
+
+            <div class="sapphire-divider" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+
+            <p class="finale-note" data-foil data-seq="5" id="finale-note"></p>
+            <p class="finale-signature" data-foil data-seq="6" id="finale-signature"></p>
+
+            <div class="finale-actions">
+              <button type="button" id="launch-fireworks-btn" class="btn-royal-gold">
+                <span id="finale-fw-label">✦ Launch Royal Fireworks</span>
+              </button>
+
+              <div class="finale-secondary-row">
+                <button type="button" id="share-invite-btn" class="btn-sapphire-outline">
+                  Share Invitation
+                </button>
+                <button type="button" id="replay-journey-btn" class="btn-sapphire-outline">
+                  ↻ Replay Royal Gate
+                </button>
+              </div>
+            </div>
+
+            <p id="finale-toast" class="finale-toast" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PERSISTENT FLOATING BOTTOM DOCK -->
+    <div id="floating-dock" class="floating-dock is-hidden" aria-label="Music and card navigation">
+      <button id="music-toggle" class="music-pill" type="button" aria-label="Toggle wedding song" aria-pressed="false">
+        <span class="eq-bars" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </span>
+        <span class="music-icon" aria-hidden="true">♪</span>
+        <span class="music-text">
+          <strong id="music-status-label">Music Off</strong>
+          <small id="music-track-name">Kudmayi · Wedding Song</small>
+        </span>
+      </button>
+
+      <div class="dock-nav-group">
+        <button id="prev-card-btn" class="dock-icon-btn" type="button" aria-label="Previous card" title="Previous">
+          ↑
+        </button>
+        <span id="card-counter" class="card-counter">01 / 07</span>
+        <button id="next-card-btn" class="dock-next-btn" type="button" aria-label="Next card">
+          <span id="dock-next-label">Next</span>
+          <span aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <audio id="bg-music" src="./assets/audio/kudmayi-wedding.mp3" preload="auto" loop playsinline webkit-playsinline></audio>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
