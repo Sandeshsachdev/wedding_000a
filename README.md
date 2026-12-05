@@ -1,6 +1,6 @@
 # Alizeh Weds Shehryar — Shahi Bangla Wedding Card
 
-Royal Sapphire Blue, Obsidian Black & Burnished Gold interactive wedding invitation featuring a first-person road approach, 3D Shahi Darwaza opening doors, 7-second silent celebratory fireworks, smooth vertical scroll-snap event cards, and Kudmayi background music.
+Royal Sapphire Blue, Obsidian Black & Burnished Gold interactive wedding invitation featuring a first-person road approach, 3D Shahi Darwaza opening doors, 7-second celebratory aerial fireworks with sky boom & crackle audio, smooth vertical scroll-snap event cards, and wedding soundtrack.
 
 ## Project Structure
 - `index.html` — Portrait card stage, one-time Road POV + Shahi Gate overlay, and vertical card deck
@@ -10,7 +10,7 @@ Royal Sapphire Blue, Obsidian Black & Burnished Gold interactive wedding invitat
 - `js/fireworks-canvas.js` — Grand aerial HTML5 Canvas fireworks synchronized with stereo sky booms & crackles
 - `js/stardust-canvas.js` — Lightweight offscreen-sprite royal stardust motes
 - `js/foil-reveal.js` — GPU-only editorial text reveal
-- `js/audio-engine.js` — Single-instance music controller (`./assets/audio/kudmayi-wedding.mp3`)
+- `js/audio-engine.js` — Single-instance music controller (`./assets/audio/saiyaan-dil-mein-aana.mp3`)
 
 ## Running Locally
 ```powershell
